@@ -1,0 +1,11 @@
+city,supplier,experience,option_name,local_departure,blocked_without_fit,unbooked_24h,service_dates
+Rome,Arco Guides,Forum walking tour,Standard,10:00,479,457,56
+Rome,Arco Guides,Forum walking tour,Standard,16:00,248,233,52
+Rome,Arco Guides,Forum walking tour,Standard,11:00,244,232,51
+Paris,Rive Atelier,Riverside gallery,Standard,10:00,220,214,47
+Rome,Arco Guides,Forum walking tour,Standard,12:00,221,213,53
+Paris,Rive Atelier,Riverside gallery,Standard,16:00,206,190,49
+Rome,Arco Guides,Forum walking tour,Standard,14:00,171,165,48
+Rome,Arco Guides,Forum walking tour,Standard,15:00,163,159,49
+Rome,Arco Guides,Forum walking tour,Standard,13:00,155,143,47
+Rome,Arco Guides,Forum walking tour,Standard,09:00,144,139,45

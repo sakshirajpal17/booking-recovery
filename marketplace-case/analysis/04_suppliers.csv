@@ -1,0 +1,7 @@
+city,supplier,checks,blocked,blocked_pct,nearby_fit,recovered_24h,product_pool,supply_pool,product_rank,supply_rank
+Rome,Arco Guides,5841,3354,57.4,1199,294,1002,2058,1,1
+Paris,Rive Atelier,7001,2239,32.0,1148,250,959,1030,2,2
+Paris,Marais Walks,3499,990,28.3,637,153,516,321,3,4
+Rome,Tevere Arts,4172,1026,24.6,619,135,509,382,4,3
+Rome,Cortile Tours,2188,465,21.3,309,55,263,147,5,5
+Paris,Passage Studio,1897,396,20.9,287,40,249,107,6,6

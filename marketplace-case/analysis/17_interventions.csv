@@ -1,0 +1,3 @@
+action,travelers,unbooked,share_of_unbooked,next_step
+Investigate extra supplier seats,4045,7543,53.63,Check whether extra seats can be supplied profitably.
+Suggest a nearby time,3498,7543,46.37,Pilot a calendar suggestion using seats already available.
